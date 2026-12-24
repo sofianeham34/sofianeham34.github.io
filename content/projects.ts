@@ -80,6 +80,7 @@ export const projects: Project[] = [
       { fr: "8 agents spécialisés", en: "8 specialised agents" },
       { fr: "3 sources de candidats", en: "3 candidate sources" },
       { fr: "monolithe ou microservices", en: "monolith or microservices" },
+      { fr: "coût et impact de chaque appel au LLM", en: "cost and impact of every LLM call" },
     ],
     cover: { src: "/img/multi-agents/interface.webp", alt: { fr: "Interface web du système multi-agents", en: "Web interface of the multi-agent system" }, w: 1440, h: 900 },
     demo: {
@@ -104,6 +105,13 @@ export const projects: Project[] = [
         text: {
           fr: "Une instance d'évaluateur par candidat, lancées en parallèle. Un vérificateur indépendant contrôle chaque note avec des règles métier : un LLM peut surévaluer, un second agent le rattrape.",
           en: "One scoring agent per candidate, run in parallel. An independent verifier checks every score against business rules: an LLM can overrate, a second agent catches it.",
+        },
+      },
+      {
+        title: { fr: "Coût et impact de chaque recherche", en: "Cost and footprint of every search" },
+        text: {
+          fr: "Chaque appel au LLM est mesuré et attribué à l'agent qui l'a fait : tokens, latence, coût et impact environnemental estimé avec EcoLogits (énergie, CO₂, eau). Le détail par agent s'affiche dans la page Métriques de l'interface.",
+          en: "Every LLM call is measured and attributed to the agent that made it: tokens, latency, cost and environmental footprint estimated with EcoLogits (energy, CO₂, water). The per-agent breakdown is shown on the app's Metrics page.",
         },
       },
       {
@@ -197,6 +205,14 @@ export const projects: Project[] = [
         },
       },
       {
+        choice: { fr: "Mesurer chaque appel au LLM", en: "Measuring every LLM call" },
+        over: { fr: "un total global en fin de recherche", en: "a single total at the end of a search" },
+        because: {
+          fr: "attribuer les tokens et l'impact à chaque agent montre lequel consomme le plus, donc où agir (modèle, taille du contexte).",
+          en: "attributing tokens and footprint to each agent shows which one consumes the most, and therefore where to act (model, context size).",
+        },
+      },
+      {
         choice: { fr: "Une API LLM au format compatible OpenAI", en: "An OpenAI-compatible LLM API" },
         over: { fr: "le SDK d'un seul fournisseur", en: "a single provider's SDK" },
         because: {
@@ -266,6 +282,7 @@ export const projects: Project[] = [
       { name: "FastAPI", role: { fr: "API REST et microservices", en: "REST API and microservices" } },
       { name: "ChromaDB", role: { fr: "mémoire RAG", en: "RAG memory" } },
       { name: "OpenRouter", role: { fr: "LLM, interchangeable via une API compatible OpenAI", en: "LLM, swappable through an OpenAI-compatible API" } },
+      { name: "EcoLogits", role: { fr: "impact environnemental des appels au LLM", en: "environmental footprint of LLM calls" } },
       { name: "Docker Compose", role: { fr: "déploiement", en: "deployment" } },
       { name: "pytest", role: { fr: "tests, dont le pipeline complet sans réseau", en: "tests, including the full pipeline offline" } },
     ],
